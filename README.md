@@ -87,3 +87,8 @@ Nach einer Änderung im Spiel `/reload` eingeben.
 ## Status
 
 Ein Hobbyprojekt. Die Logik ist in einer Simulation getestet. Im Spiel läuft sie bisher auf WoW Forever.
+
+## Lizenz
+
+[MIT](LICENSE): Du darfst das Addon frei benutzen, verändern und weitergeben, solange der
+Lizenzhinweis erhalten bleibt.
