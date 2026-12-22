@@ -1,0 +1,6 @@
+## Interface: 16001
+## Title: SchurkenRota
+## Notes: Zeigt die nächste Fähigkeit der Kampf-Schurken-Rotation
+## SavedVariables: SchurkenRotaDB
+
+SchurkenRota.lua
